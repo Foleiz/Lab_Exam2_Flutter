@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(flutter pub get)",
+      "Bash(dart run build_runner build --delete-conflicting-outputs)",
+      "Bash(flutter analyze)",
+      "Bash(flutter devices)",
+      "Bash(flutter run -d windows)",
+      "Bash(flutter run -d chrome)",
+      "Bash(flutter emulators)",
+      "Bash(flutter run -d emulator-5554)",
+      "Bash(dart run build_runner clean)",
+      "Bash(dart run build_runner build --delete-conflicting-outputs --verbose)",
+      "Bash(dart analyze lib/data/models/food_model.dart)",
+      "Bash(flutter analyze lib/data/models/food_model.dart)",
+      "Bash(dart pub deps --style=list)",
+      "Bash(python3 -c \"import json; g=json.load\\(open\\(''.dart_tool/build/asset_graph.json''\\)\\); nodes=[n for n in g.get\\(''nodes'',[]\\) if ''food_model'' in str\\(n.get\\(''key'',''''\\)\\)]; print\\(json.dumps\\(nodes, indent=2\\)\\)\")",
+      "Bash(python3 -c \":*)",
+      "Bash(flutter clean)",
+      "Bash(flutter test test/unit/food_bloc_test.dart test/widget/add_food_form_test.dart --reporter=expanded)",
+      "Bash(flutter test test/unit/food_bloc_test.dart test/widget/add_food_form_test.dart)"
+    ]
+  }
+}
